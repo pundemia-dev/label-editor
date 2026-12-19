@@ -15,7 +15,7 @@ if [[ ! -x "$python" ]]; then
 fi
 
 if ! "$python" -c \
-    'import torch, ultralytics, customtkinter, cv2; assert torch.version.hip and torch.cuda.is_available()' \
+    'import torch, ultralytics, cv2; assert torch.version.hip and torch.cuda.is_available()' \
     2>/dev/null; then
     echo "This interpreter does not have working ROCm PyTorch and editor dependencies:" >&2
     echo "  $python" >&2
@@ -23,5 +23,5 @@ if ! "$python" -c \
     exit 1
 fi
 
-export PYTHONPATH="$root/src${PYTHONPATH:+:$PYTHONPATH}"
-exec "$python" -m label_editor.label_ui "$@"
+export LABEL_EDITOR_PYTHON="$python"
+exec cargo run --locked --release --manifest-path "$root/Cargo.toml" --bin label-editor -- "$@"

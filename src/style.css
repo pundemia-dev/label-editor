@@ -1,0 +1,14 @@
+.editor, .panel { background: #101318; color: #e5e9f1; padding: 8px; }
+.panel { background: #1b2029; border-radius: 9px; }
+.editor button, .panel button { background: #2a3241; color: #e8eef9; border: 0; border-radius: 6px; box-shadow: none; text-shadow: none; padding: 4px 9px; min-height: 23px; }
+.editor button:hover, .panel button:hover { background: #384966; }
+.editor button.suggested-action, .panel button.suggested-action { background: #206da2; color: white; }
+.editor button.active-tool { background: #3269cc; color: white; }
+.editor button:disabled, .panel button:disabled { opacity: 0.45; }
+.editor entry, .panel entry, .editor spinbutton, .panel spinbutton { background: #10161f; color: #eef4ff; border: 1px solid #3c4655; border-radius: 5px; min-height: 26px; padding: 1px 5px; }
+.panel .heading { font-weight: bold; color: #a6c9ff; margin: 4px 0; }
+.editor progressbar progress { background: #54bcf0; }
+.editor paned > separator { background: #303b4c; border: 0; border-radius: 3px; }
+.editor paned.horizontal > separator { min-width: 7px; }
+.editor paned.vertical > separator { min-height: 7px; }
+.editor paned > separator:hover { background: #599de4; }

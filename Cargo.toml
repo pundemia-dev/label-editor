@@ -1,0 +1,31 @@
+[package]
+name = "label-editor"
+version = "0.3.0"
+edition = "2024"
+default-run = "label-editor"
+description = "Редактор разметки изображений и видеотреков"
+
+[features]
+default = ["gui"]
+gui = ["dep:gtk"]
+
+[[bin]]
+name = "label-editor"
+path = "src/main.rs"
+required-features = ["gui"]
+
+[dependencies]
+anyhow = "1"
+clap = { version = "4", features = ["derive"] }
+csv = "1"
+gtk = { package = "gtk4", version = "0.11", features = ["v4_10"], optional = true }
+image = { version = "0.25", default-features = false, features = ["jpeg", "png", "tiff", "bmp", "webp"] }
+quick-xml = "0.39"
+roxmltree = "0.21"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tempfile = "3"
+walkdir = "2"
+
+[profile.dev]
+debug = 0
