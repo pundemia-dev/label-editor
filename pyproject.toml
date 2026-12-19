@@ -1,0 +1,20 @@
+[project]
+name = "label-editor"
+version = "0.2.0"
+description = "Desktop editor for image/video bounding boxes, tracks and neural-network re-annotation"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "customtkinter>=6.0.0",
+    "torch>=2.15.0",
+    "torchvision>=0.29.0",
+    "ultralytics>=8.4.215",
+]
+
+[project.scripts]
+label-editor = "label_editor.label_ui:main"
+label-autolabel = "label_editor.autolabel:main"
+
+[build-system]
+requires = ["uv_build>=0.13.8,<0.14.0"]
+build-backend = "uv_build"

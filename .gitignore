@@ -1,0 +1,16 @@
+.venv/
+.venv-*/
+__pycache__/
+*.py[oc]
+*.egg-info/
+build/
+dist/
+.uv-cache/
+.tmp/
+runs/
+.DS_Store
+
+# Auto-downloaded model weights.
+yolo26*.pt
+mobile_sam.pt
+sam2.1_*.pt
